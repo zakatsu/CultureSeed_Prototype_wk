@@ -1,0 +1,20 @@
+# Local credentials and environment settings
+/includes/db_config.local.php
+/.env
+
+# Private project documents
+/*仕様書*.md
+/SAKURA_DEPLOY.md
+/*デプロイ*.md
+/private-docs/
+/sql/
+
+# Local deployment packages
+/sakura-upload/
+/deploy-package/
+/*.zip
+/*.tar.gz
+
+# OS and editor-generated files
+/.DS_Store
+/.vscode/sftp.json
